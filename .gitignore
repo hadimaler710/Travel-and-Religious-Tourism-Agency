@@ -1,0 +1,11 @@
+# Dependencies are platform-specific; install them from the lockfile.
+node_modules/
+
+# Build output and local Vercel state
+dist/
+.vercel/
+
+# Local environment and logs
+.env*
+!.env.example
+npm-debug.log*
