@@ -1,0 +1,70 @@
+/**
+ * Central image library. All photography comes from Pexels (free licence).
+ * To swap an image, change the Pexels id here — or replace `px()` with your own CDN.
+ * The `w` query parameter is rewritten by <SmartImage /> to build responsive srcSets.
+ */
+export const px = (id: number, w = 1200) =>
+  `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=${w}`;
+
+export const IMG = {
+  // Sacred cities
+  haramAerial: px(35332386),
+  haramNight: px(4118038),
+  tawaf: px(38546892),
+  kaabaDay: px(11667465),
+  kaabaClose: px(26436662),
+  kaabaCrowd: px(18996760),
+  kaabaNightB: px(11667462),
+  nabawiDomes: px(34731505),
+  nabawiSunset: px(35385107),
+  nabawiInterior: px(13630785),
+  nabawiCourtyard: px(6099936),
+  nabawiExterior: px(20735113),
+  makkahSkyline: px(36376687),
+  makkahTower: px(27291499),
+  makkahTowerB: px(35299527),
+  // Destinations
+  istanbul: px(39070540),
+  istanbulBosphorus: px(18398447),
+  istanbulBridge: px(33584200),
+  istanbulSunset: px(9288705),
+  dubai: px(36260020),
+  dubaiWide: px(19664340),
+  dubaiNight: px(5577693),
+  dubaiBurj: px(31566720),
+  paris: px(30379456),
+  parisLow: px(14763491),
+  parisSkyline: px(4456347),
+  parisStreet: px(31183882),
+  maldives: px(9394274),
+  maldivesVillas: px(3293192),
+  maldivesHuts: px(9149407),
+  maldivesLagoon: px(4727701),
+  klTowers: px(20415688),
+  klNight: px(30575600),
+  klLow: px(3201647),
+  klGlass: px(9395978),
+  swissLake: px(20385882),
+  swissOeschinen: px(27667695),
+  swissAerial: px(32396289),
+  swissSail: px(40090812),
+  // Services & lifestyle
+  planeSunset: px(34358440),
+  planeWing: px(14482714),
+  planeCloud: px(38294333),
+  passport: px(39356208),
+  passportB: px(33497885),
+  hotelDubai: px(34496715),
+  hotelClassic: px(97083),
+  hotelIstanbul: px(17836120),
+  hotelBedroom: px(24461266),
+  familyA: px(4173213),
+  familyB: px(4173221),
+  familyC: px(4173222),
+  consultantA: px(8204312),
+  consultantB: px(7681560),
+  consultantC: px(7682462),
+  consultantD: px(8867472),
+  patternDome: px(29076267),
+  patternMosque: px(29903474),
+} as const;
